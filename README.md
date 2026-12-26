@@ -1,34 +1,43 @@
-# 🚀 Apollo Analytics Academy - Notebooks & Conteúdos
+# Apollo Analytics Academy — códigos dos posts
 
-Seja muito bem-vindo(a) ao repositório oficial de códigos da **Apollo Analytics Academy**! 
+Aqui mora o código por trás dos posts da **Apollo Analytics Academy**: os notebooks que geram os gráficos, modelos e simuladores que você vê no Instagram, organizados por série para você encontrar, rodar e adaptar.
 
-Aqui você vai encontrar todos os notebooks em Python que utilizo nos conteúdos, carrosséis e posts lá do perfil do Instagram. A ideia é descomplicar a análise de dados, mostrar a prática sem enrolação e ajudar você a destravar seus projetos.
+> Apollo, aqui, é o deus grego — nada de foguete. O assunto é estatística aplicada a problema de negócio.
 
----
+## Comece por aqui
 
-## 🔓 Licença e Permissão de Uso
+| Série | O que você encontra | Pasta |
+|---|---|---|
+| Regressão Logística | coeficientes, corte *k*, matriz de confusão, ROC e AUC | [`regressao-logistica/`](regressao-logistica/) |
+| Séries Temporais | tendência, sazonalidade e previsão | [`series-temporais/`](series-temporais/) |
+| Visualização | gráficos que um executivo entende em 10 segundos | [`visualizacao/`](visualizacao/) |
+| Simuladores | HTML interativos dos posts (o mesmo que roda no site) | [`simuladores/`](simuladores/) |
 
-Fique **totalmente à vontade**! Sinta-se em casa para:
-* 📥 Baixar todos os arquivos;
-* 🔄 Clonar o repositório;
-* 🛠️ Modificar, adaptar e usar os códigos nos seus próprios projetos, estudos ou no trabalho.
+Os códigos que hoje estão no Google Colab e no site estão sendo migrados para cá, post a post. Cada pasta de post traz o notebook, um README curto com a pergunta que o post responde e o link para o Instagram.
 
-Tudo o que está aqui foi feito para ser compartilhado e usado. Se puder dar aquela ⭐ estrelinha no repositório para apoiar o projeto, eu agradeço demais!
+## Como rodar
 
----
+1. Abra a pasta do post que você quer estudar.
+2. Clique no botão **Open in Colab** do README da pasta — o notebook abre direto no Google Colab, sem instalar nada.
+3. Rode célula a célula. A ideia é você mudar os parâmetros e ver o que acontece, não só assistir.
 
-## 📂 O que tem por aqui?
-
-Em breve, você encontrará pastas organizadas por temas, contendo:
-* **Análise Exploratória de Dados (EDA):** Limpeza, manipulação e descoberta de insights.
-* **Visualização de Gráficos:** Criação de visuais claros e direto ao ponto.
-* **Modelagem e Regressão:** Construção de modelos preditivos passo a passo.
-
----
-
-## 💡 Como usar?
-
-Você pode clonar o repositório via terminal:
+Prefere rodar na sua máquina? Clone o repositório:
 
 ```bash
-git clone [https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git](https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git)
+git clone https://github.com/igornvidal/apollo_analytics_academy.git
+```
+
+## Projeto de portfólio completo
+
+Quer ver um projeto de ponta a ponta, do problema de negócio ao insight — o formato que ensino no Kickoff Analítico? Comece pelo case Olist: [exemplo_apollo](https://github.com/igornvidal/exemplo_apollo) — tempo de entrega, frete e satisfação do cliente, com SQL, NPS e regressão.
+
+## Licença e uso
+
+Pode baixar, clonar, modificar e usar nos seus estudos, no seu portfólio e no trabalho. Se ajudar, uma estrela no repositório apoia o projeto e me diz que vale continuar publicando.
+
+## Quem faz
+
+**Igor Nascimento Vidal** — físico pela UNICAMP, gerente de Data & Analytics (MarTech) e fundador da Apollo Analytics Academy.
+
+- Instagram: [@apolloanalyticsacademy](https://www.instagram.com/apolloanalyticsacademy/)
+- Mentorias e Kickoff: https://apolloanalyticsacademy.com.br/mentoria/
