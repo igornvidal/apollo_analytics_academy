@@ -15,6 +15,14 @@ Aqui mora o código por trás dos posts da **Apollo Analytics Academy**: os note
 
 Os códigos que hoje estão no Google Colab e no site estão sendo migrados para cá, post a post. Cada pasta de post traz o notebook, um README curto com a pergunta que o post responde e o link para o Instagram.
 
+## Já publicados
+
+Notebooks de posts anteriores, ainda nas pastas originais — a migração para as séries acima é gradual, sem quebrar link já compartilhado:
+
+- **Análises:** Aleatoriedade · Análise Iris · Análise de ELO (xadrez) · Bola rolando por time · Desvio-padrão e IC (temperatura das cidades) · TME Callcenter · Taxa de Conversão IA · Tempo de Espera Matchmaking — em [`análises/`](análises/)
+- **Modelagem:** Dribles no Futebol · Pinguins · QQ-Plots F1 — em [`modelagem/`](modelagem/)
+- **Visualização:** Rede de Passes Argentina — em [`visualização/`](visualização/)
+
 ## Como rodar
 
 1. Abra a pasta do post que você quer estudar.
